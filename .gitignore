@@ -1,0 +1,42 @@
+# Python virtual environment
+.venv/
+# Environment variables
+.env
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Distribution / packaging
+build/
+*.egg-info/
+# PyInstaller
+*.manifest
+*.spec
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+# Jupyter Notebook
+.ipynb_checkpoints
+# VS Code settings
+.vscode/
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+# Static files (if you want to ignore)
+static/
+# Logs
+*.log

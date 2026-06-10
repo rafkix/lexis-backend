@@ -1,0 +1,1051 @@
+﻿[{
+        "id": 1,
+        "region_id": 1,
+        "name": "Oltinko'l District"
+    },
+    {
+        "id": 2,
+        "region_id": 1,
+        "name": "Andijon District"
+    },
+    {
+        "id": 3,
+        "region_id": 1,
+        "name": "Baliqchi District"
+    },
+    {
+        "id": 4,
+        "region_id": 1,
+        "name": "Bo'z District"
+    },
+    {
+        "id": 5,
+        "region_id": 1,
+        "name": "Buloqboshi District"
+    },
+    {
+        "id": 6,
+        "region_id": 1,
+        "name": "Jalaquduq District"
+    },
+    {
+        "id": 7,
+        "region_id": 1,
+        "name": "Izboskan District"
+    },
+    {
+        "id": 8,
+        "region_id": 1,
+        "name": "Ulug'nor District"
+    },
+    {
+        "id": 9,
+        "region_id": 1,
+        "name": "Qo'rg'ontepa District"
+    },
+    {
+        "id": 10,
+        "region_id": 1,
+        "name": "Asaka District"
+    },
+    {
+        "id": 11,
+        "region_id": 1,
+        "name": "Marxamat District"
+    },
+    {
+        "id": 12,
+        "region_id": 1,
+        "name": "Shahrixon District"
+    },
+    {
+        "id": 13,
+        "region_id": 1,
+        "name": "Paxtaobod District"
+    },
+    {
+        "id": 14,
+        "region_id": 1,
+        "name": "Xo'jaobod District"
+    },
+    {
+        "id": 15,
+        "region_id": 1,
+        "name": "Andijon"
+    },
+    {
+        "id": 16,
+        "region_id": 1,
+        "name": "Xonobod"
+    },
+    {
+        "id": 17,
+        "region_id": 2,
+        "name": "Olot District"
+    },
+    {
+        "id": 18,
+        "region_id": 2,
+        "name": "Buxoro District"
+    },
+    {
+        "id": 19,
+        "region_id": 2,
+        "name": "Vobkent District"
+    },
+    {
+        "id": 20,
+        "region_id": 2,
+        "name": "G'ijduvon District"
+    },
+    {
+        "id": 21,
+        "region_id": 2,
+        "name": "Kogon District"
+    },
+    {
+        "id": 22,
+        "region_id": 2,
+        "name": "Qorako'l District"
+    },
+    {
+        "id": 23,
+        "region_id": 2,
+        "name": "Qorovulbozor District"
+    },
+    {
+        "id": 24,
+        "region_id": 2,
+        "name": "Peshku District"
+    },
+    {
+        "id": 25,
+        "region_id": 2,
+        "name": "Romitan District"
+    },
+    {
+        "id": 26,
+        "region_id": 2,
+        "name": "Jondor District"
+    },
+    {
+        "id": 27,
+        "region_id": 2,
+        "name": "Shofirkon District"
+    },
+    {
+        "id": 28,
+        "region_id": 2,
+        "name": "Buxoro"
+    },
+    {
+        "id": 29,
+        "region_id": 2,
+        "name": "Kogon"
+    },
+    {
+        "id": 30,
+        "region_id": 3,
+        "name": "Arnasoy District"
+    },
+    {
+        "id": 31,
+        "region_id": 3,
+        "name": "Baxmal District"
+    },
+    {
+        "id": 32,
+        "region_id": 3,
+        "name": "G'allaorol District"
+    },
+    {
+        "id": 33,
+        "region_id": 3,
+        "name": "Do'stlik District"
+    },
+    {
+        "id": 34,
+        "region_id": 3,
+        "name": "Zomin District"
+    },
+    {
+        "id": 35,
+        "region_id": 3,
+        "name": "Zarbdor District"
+    },
+    {
+        "id": 36,
+        "region_id": 3,
+        "name": "Mirzacho'l District"
+    },
+    {
+        "id": 37,
+        "region_id": 3,
+        "name": "Zafarobod District"
+    },
+    {
+        "id": 38,
+        "region_id": 3,
+        "name": "Paxtakor District"
+    },
+    {
+        "id": 39,
+        "region_id": 3,
+        "name": "Forish District"
+    },
+    {
+        "id": 40,
+        "region_id": 3,
+        "name": "Yangiobod District"
+    },
+    {
+        "id": 41,
+        "region_id": 3,
+        "name": "Jizzax"
+    },
+    {
+        "id": 42,
+        "region_id": 4,
+        "name": "G'uzor District"
+    },
+    {
+        "id": 43,
+        "region_id": 4,
+        "name": "Dehqonobod District"
+    },
+    {
+        "id": 44,
+        "region_id": 4,
+        "name": "Qamashi District"
+    },
+    {
+        "id": 45,
+        "region_id": 4,
+        "name": "Qarshi District"
+    },
+    {
+        "id": 46,
+        "region_id": 4,
+        "name": "Koson District"
+    },
+    {
+        "id": 47,
+        "region_id": 4,
+        "name": "Kitob District"
+    },
+    {
+        "id": 48,
+        "region_id": 4,
+        "name": "Mirishkor District"
+    },
+    {
+        "id": 49,
+        "region_id": 4,
+        "name": "Muborak District"
+    },
+    {
+        "id": 50,
+        "region_id": 4,
+        "name": "Nishon District"
+    },
+    {
+        "id": 51,
+        "region_id": 4,
+        "name": "Kasbi District"
+    },
+    {
+        "id": 52,
+        "region_id": 4,
+        "name": "Chiroqchi District"
+    },
+    {
+        "id": 53,
+        "region_id": 4,
+        "name": "Shahrisabz District"
+    },
+    {
+        "id": 54,
+        "region_id": 4,
+        "name": "Yakkabog' District"
+    },
+    {
+        "id": 55,
+        "region_id": 4,
+        "name": "Qarshi"
+    },
+    {
+        "id": 56,
+        "region_id": 4,
+        "name": "Shahrisabz"
+    },
+    {
+        "id": 57,
+        "region_id": 5,
+        "name": "Konimex District"
+    },
+    {
+        "id": 58,
+        "region_id": 5,
+        "name": "Qiziltepa District"
+    },
+    {
+        "id": 59,
+        "region_id": 5,
+        "name": "Navbahor District"
+    },
+    {
+        "id": 60,
+        "region_id": 5,
+        "name": "Karmana District"
+    },
+    {
+        "id": 61,
+        "region_id": 5,
+        "name": "Nurota District"
+    },
+    {
+        "id": 62,
+        "region_id": 5,
+        "name": "Tomdi District"
+    },
+    {
+        "id": 63,
+        "region_id": 5,
+        "name": "Uchquduq District"
+    },
+    {
+        "id": 64,
+        "region_id": 5,
+        "name": "Xatirchi District"
+    },
+    {
+        "id": 65,
+        "region_id": 5,
+        "name": "Navoiy"
+    },
+    {
+        "id": 66,
+        "region_id": 6,
+        "name": "Mingbuloq District"
+    },
+    {
+        "id": 67,
+        "region_id": 6,
+        "name": "Kosonsoy District"
+    },
+    {
+        "id": 68,
+        "region_id": 6,
+        "name": "Namangan District"
+    },
+    {
+        "id": 69,
+        "region_id": 6,
+        "name": "Norin District"
+    },
+    {
+        "id": 70,
+        "region_id": 6,
+        "name": "Pop District"
+    },
+    {
+        "id": 71,
+        "region_id": 6,
+        "name": "To'raqo'rg'on District"
+    },
+    {
+        "id": 72,
+        "region_id": 6,
+        "name": "Uychi District"
+    },
+    {
+        "id": 73,
+        "region_id": 6,
+        "name": "Uchqo'rg'on District"
+    },
+    {
+        "id": 74,
+        "region_id": 6,
+        "name": "Chortoq District"
+    },
+    {
+        "id": 75,
+        "region_id": 6,
+        "name": "Chust District"
+    },
+    {
+        "id": 76,
+        "region_id": 6,
+        "name": "Yangiqo'rg'on District"
+    },
+    {
+        "id": 77,
+        "region_id": 6,
+        "name": "Namangan"
+    },
+    {
+        "id": 78,
+        "region_id": 7,
+        "name": "Oqdaryo District"
+    },
+    {
+        "id": 79,
+        "region_id": 7,
+        "name": "Bulung'ur District"
+    },
+    {
+        "id": 80,
+        "region_id": 7,
+        "name": "Jomboy District"
+    },
+    {
+        "id": 81,
+        "region_id": 7,
+        "name": "Ishtixon District"
+    },
+    {
+        "id": 82,
+        "region_id": 7,
+        "name": "Kattaqo'rg'on District"
+    },
+    {
+        "id": 83,
+        "region_id": 7,
+        "name": "Qo'shrabot District"
+    },
+    {
+        "id": 84,
+        "region_id": 7,
+        "name": "Narpay District"
+    },
+    {
+        "id": 85,
+        "region_id": 7,
+        "name": "Payariq District"
+    },
+    {
+        "id": 86,
+        "region_id": 7,
+        "name": "Pastdarg'om District"
+    },
+    {
+        "id": 87,
+        "region_id": 7,
+        "name": "Paxtachi District"
+    },
+    {
+        "id": 88,
+        "region_id": 7,
+        "name": "Samarqand District"
+    },
+    {
+        "id": 89,
+        "region_id": 7,
+        "name": "Nurobod District"
+    },
+    {
+        "id": 90,
+        "region_id": 7,
+        "name": "Urgut District"
+    },
+    {
+        "id": 91,
+        "region_id": 7,
+        "name": "Tayloq District"
+    },
+    {
+        "id": 92,
+        "region_id": 7,
+        "name": "Samarqand"
+    },
+    {
+        "id": 93,
+        "region_id": 7,
+        "name": "Kattaqo'rg'on"
+    },
+    {
+        "id": 94,
+        "region_id": 14,
+        "name": "Oltinsoy District"
+    },
+    {
+        "id": 95,
+        "region_id": 14,
+        "name": "Angor District"
+    },
+    {
+        "id": 96,
+        "region_id": 14,
+        "name": "Boysun District"
+    },
+    {
+        "id": 97,
+        "region_id": 14,
+        "name": "Muzrabot District"
+    },
+    {
+        "id": 98,
+        "region_id": 14,
+        "name": "Denov District"
+    },
+    {
+        "id": 99,
+        "region_id": 14,
+        "name": "Jarqo'rg'on District"
+    },
+    {
+        "id": 100,
+        "region_id": 14,
+        "name": "Qumqo'rg'on District"
+    },
+    {
+        "id": 101,
+        "region_id": 14,
+        "name": "Qiziriq District"
+    },
+    {
+        "id": 102,
+        "region_id": 14,
+        "name": "Sariosiyo District"
+    },
+    {
+        "id": 103,
+        "region_id": 14,
+        "name": "Termiz District"
+    },
+    {
+        "id": 104,
+        "region_id": 14,
+        "name": "Uzun District"
+    },
+    {
+        "id": 105,
+        "region_id": 14,
+        "name": "Sherobod District"
+    },
+    {
+        "id": 106,
+        "region_id": 14,
+        "name": "Sho'rchi District"
+    },
+    {
+        "id": 107,
+        "region_id": 8,
+        "name": "Oqoltin District"
+    },
+    {
+        "id": 108,
+        "region_id": 8,
+        "name": "Boyovut District"
+    },
+    {
+        "id": 109,
+        "region_id": 8,
+        "name": "Sayxunobod District"
+    },
+    {
+        "id": 110,
+        "region_id": 8,
+        "name": "Guliston District"
+    },
+    {
+        "id": 111,
+        "region_id": 8,
+        "name": "Sardoba District"
+    },
+    {
+        "id": 112,
+        "region_id": 8,
+        "name": "Mirzaobod District"
+    },
+    {
+        "id": 113,
+        "region_id": 8,
+        "name": "Sirdaryo District"
+    },
+    {
+        "id": 114,
+        "region_id": 8,
+        "name": "Xovos District"
+    },
+    {
+        "id": 115,
+        "region_id": 8,
+        "name": "Guliston"
+    },
+    {
+        "id": 116,
+        "region_id": 8,
+        "name": "Shirin"
+    },
+    {
+        "id": 117,
+        "region_id": 8,
+        "name": "Yangiyer"
+    },
+    {
+        "id": 118,
+        "region_id": 9,
+        "name": "Uchtepa District"
+    },
+    {
+        "id": 119,
+        "region_id": 9,
+        "name": "Bektemir District"
+    },
+    {
+        "id": 120,
+        "region_id": 9,
+        "name": "Yunusobod District"
+    },
+    {
+        "id": 121,
+        "region_id": 9,
+        "name": "Mirzo Ulug'bek District"
+    },
+    {
+        "id": 122,
+        "region_id": 9,
+        "name": "Mirobod District"
+    },
+    {
+        "id": 123,
+        "region_id": 9,
+        "name": "Shayxontohur District"
+    },
+    {
+        "id": 124,
+        "region_id": 9,
+        "name": "Olmazor District"
+    },
+    {
+        "id": 125,
+        "region_id": 9,
+        "name": "Sirg'ali District"
+    },
+    {
+        "id": 126,
+        "region_id": 9,
+        "name": "Yakkasaroy District"
+    },
+    {
+        "id": 127,
+        "region_id": 9,
+        "name": "Yashnobod District"
+    },
+    {
+        "id": 128,
+        "region_id": 9,
+        "name": "Chilonzor District"
+    },
+    {
+        "id": 129,
+        "region_id": 10,
+        "name": "Oqqo'rg'on District"
+    },
+    {
+        "id": 130,
+        "region_id": 10,
+        "name": "Ohangaron District"
+    },
+    {
+        "id": 131,
+        "region_id": 10,
+        "name": "Bekobod District"
+    },
+    {
+        "id": 132,
+        "region_id": 10,
+        "name": "Bo'stonliq District"
+    },
+    {
+        "id": 133,
+        "region_id": 10,
+        "name": "Bo'ka District"
+    },
+    {
+        "id": 134,
+        "region_id": 10,
+        "name": "Zangiota District"
+    },
+    {
+        "id": 135,
+        "region_id": 10,
+        "name": "Yuqorichirchiq District"
+    },
+    {
+        "id": 136,
+        "region_id": 10,
+        "name": "Qibray District"
+    },
+    {
+        "id": 137,
+        "region_id": 10,
+        "name": "Parkent District"
+    },
+    {
+        "id": 138,
+        "region_id": 10,
+        "name": "Piskent District"
+    },
+    {
+        "id": 139,
+        "region_id": 10,
+        "name": "O'rtachirchiq District"
+    },
+    {
+        "id": 140,
+        "region_id": 10,
+        "name": "Chinoz District"
+    },
+    {
+        "id": 141,
+        "region_id": 10,
+        "name": "Yangiyo'l District"
+    },
+    {
+        "id": 142,
+        "region_id": 10,
+        "name": "Toshkent District"
+    },
+    {
+        "id": 143,
+        "region_id": 10,
+        "name": "Nurafshon"
+    },
+    {
+        "id": 144,
+        "region_id": 10,
+        "name": "Olmaliq"
+    },
+    {
+        "id": 145,
+        "region_id": 10,
+        "name": "Angren"
+    },
+    {
+        "id": 146,
+        "region_id": 10,
+        "name": "Bekobod"
+    },
+    {
+        "id": 147,
+        "region_id": 10,
+        "name": "Ohangaron"
+    },
+    {
+        "id": 148,
+        "region_id": 10,
+        "name": "Chirchiq"
+    },
+    {
+        "id": 149,
+        "region_id": 10,
+        "name": "Yangiyo'l"
+    },
+    {
+        "id": 150,
+        "region_id": 11,
+        "name": "Oltiariq District"
+    },
+    {
+        "id": 151,
+        "region_id": 11,
+        "name": "Qo'shtepa District"
+    },
+    {
+        "id": 152,
+        "region_id": 11,
+        "name": "Bog'dod District"
+    },
+    {
+        "id": 153,
+        "region_id": 11,
+        "name": "Buvayda District"
+    },
+    {
+        "id": 154,
+        "region_id": 11,
+        "name": "Beshariq District"
+    },
+    {
+        "id": 155,
+        "region_id": 11,
+        "name": "Quva District"
+    },
+    {
+        "id": 156,
+        "region_id": 11,
+        "name": "Uchko'prik District"
+    },
+    {
+        "id": 157,
+        "region_id": 11,
+        "name": "Rishton District"
+    },
+    {
+        "id": 158,
+        "region_id": 11,
+        "name": "So'x District"
+    },
+    {
+        "id": 159,
+        "region_id": 11,
+        "name": "Toshloq District"
+    },
+    {
+        "id": 160,
+        "region_id": 11,
+        "name": "O'zbekiston District"
+    },
+    {
+        "id": 161,
+        "region_id": 11,
+        "name": "Farg'ona District"
+    },
+    {
+        "id": 162,
+        "region_id": 11,
+        "name": "Dang'ara District"
+    },
+    {
+        "id": 163,
+        "region_id": 11,
+        "name": "Furqat District"
+    },
+    {
+        "id": 164,
+        "region_id": 11,
+        "name": "Yozyovon District"
+    },
+    {
+        "id": 165,
+        "region_id": 11,
+        "name": "Farg'ona"
+    },
+    {
+        "id": 166,
+        "region_id": 11,
+        "name": "Qo'qon"
+    },
+    {
+        "id": 167,
+        "region_id": 11,
+        "name": "Quvasoy"
+    },
+    {
+        "id": 168,
+        "region_id": 11,
+        "name": "Marg'ilon"
+    },
+    {
+        "id": 169,
+        "region_id": 12,
+        "name": "Bog'ot District"
+    },
+    {
+        "id": 170,
+        "region_id": 12,
+        "name": "Gurlan District"
+    },
+    {
+        "id": 171,
+        "region_id": 12,
+        "name": "Qo'shko'pir District"
+    },
+    {
+        "id": 172,
+        "region_id": 12,
+        "name": "Urganch District"
+    },
+    {
+        "id": 173,
+        "region_id": 12,
+        "name": "Xazorasp District"
+    },
+    {
+        "id": 174,
+        "region_id": 12,
+        "name": "Xonqa District"
+    },
+    {
+        "id": 175,
+        "region_id": 12,
+        "name": "Xiva District"
+    },
+    {
+        "id": 176,
+        "region_id": 12,
+        "name": "Shovot District"
+    },
+    {
+        "id": 177,
+        "region_id": 12,
+        "name": "Yangiariq District"
+    },
+    {
+        "id": 178,
+        "region_id": 12,
+        "name": "Yangibozor District"
+    },
+    {
+        "id": 179,
+        "region_id": 12,
+        "name": "Urganch"
+    },
+    {
+        "id": 180,
+        "region_id": 12,
+        "name": "Xiva"
+    },
+    {
+        "id": 181,
+        "region_id": 13,
+        "name": "Amudaryo District"
+    },
+    {
+        "id": 182,
+        "region_id": 13,
+        "name": "Beruniy District"
+    },
+    {
+        "id": 183,
+        "region_id": 13,
+        "name": "Qorao'zak District"
+    },
+    {
+        "id": 184,
+        "region_id": 13,
+        "name": "Kegeyli District"
+    },
+    {
+        "id": 185,
+        "region_id": 13,
+        "name": "Qo'ng'irot District"
+    },
+    {
+        "id": 186,
+        "region_id": 13,
+        "name": "Qanliko'l District"
+    },
+    {
+        "id": 187,
+        "region_id": 13,
+        "name": "Mo'ynoq District"
+    },
+    {
+        "id": 188,
+        "region_id": 13,
+        "name": "Nukus District"
+    },
+    {
+        "id": 189,
+        "region_id": 13,
+        "name": "Taxiatosh District"
+    },
+    {
+        "id": 190,
+        "region_id": 13,
+        "name": "Taxtako'pir District"
+    },
+    {
+        "id": 191,
+        "region_id": 13,
+        "name": "To'rtko'l District"
+    },
+    {
+        "id": 192,
+        "region_id": 13,
+        "name": "Xo'jayli District"
+    },
+    {
+        "id": 193,
+        "region_id": 13,
+        "name": "Chimboy District"
+    },
+    {
+        "id": 194,
+        "region_id": 13,
+        "name": "Shumanay District"
+    },
+    {
+        "id": 195,
+        "region_id": 13,
+        "name": "Ellikqal'a District"
+    },
+    {
+        "id": 196,
+        "region_id": 13,
+        "name": "Nukus"
+    },
+    {
+        "id": 197,
+        "region_id": 3,
+        "name": "Sh.Rashidov District"
+    },
+    {
+        "id": 198,
+        "region_id": 5,
+        "name": "Zarafshon"
+    },
+    {
+        "id": 199,
+        "region_id": 14,
+        "name": "Termiz"
+    },
+    {
+        "id": 200,
+        "region_id": 9,
+        "name": "Toshkent shahrining tumanlari"
+    },
+    {
+        "id": 201,
+        "region_id": 10,
+        "name": "Quyichirchiq District"
+    },
+    {
+        "id": 202,
+        "region_id": 8,
+        "name": "Baxt shaxar"
+    },
+    {
+        "id": 203,
+        "region_id": 13,
+        "name": "Bo‘zatov District"
+    },
+    {
+        "id": 204,
+        "region_id": 14,
+        "name": "Bandixon District"
+    },
+    {
+        "id": 205,
+        "region_id": 12,
+        "name": "Tuproqqal'a District"
+    },
+    {
+        "id": 206,
+        "region_id": 5,
+        "name": "G‘ozg‘on District"
+    },
+    {
+        "id": 207,
+        "region_id": 9,
+        "name": "Yangihayot District"
+    },
+    {
+        "id": 208,
+        "region_id": 4,
+        "name": "Ko‘kdala District"
+    },
+    {
+        "id": 209,
+        "region_id": 6,
+        "name": "Davlatobod District"
+    },
+    {
+        "id": 210,
+        "region_id": 6,
+        "name": "Yangi Namangan District"
+    }
+]
